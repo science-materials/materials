@@ -32,14 +32,6 @@
     "keywords": []
   },
   {
-    "title": "Advanced Materials for Oral Application (Volume 2)",
-    "authors": "Laura-Cristina Rusu, Lavinia Cosmina Ardelean",
-    "doi": "10.3390/ma18051042",
-    "year": 2025,
-    "abstract": "<jats:p>This editorial aims to present the contributions published in the second volume of the Special Issue “Advanced Materials for Oral Application”, journal Materials [...]</jats:p>",
-    "keywords": []
-  },
-  {
     "title": "Functional materials and structural materials for reactors",
     "authors": "Rongzheng Liu, Xinyu Cheng",
     "doi": "10.1016/b978-0-443-23810-9.00017-3",
@@ -48,17 +40,17 @@
     "keywords": []
   },
   {
-    "title": "Steel, Alloys, Green Chemistry, Bio-Based Materials and other Functional Materials",
-    "authors": "Ade Wahyu Yusariarta, Ramesh K. Agarwal",
-    "doi": "10.4028/b-g3q0ok",
+    "title": "Advanced Materials for Oral Application (Volume 2)",
+    "authors": "Laura-Cristina Rusu, Lavinia Cosmina Ardelean",
+    "doi": "10.3390/ma18051042",
     "year": 2025,
-    "abstract": "",
+    "abstract": "<jats:p>This editorial aims to present the contributions published in the second volume of the Special Issue “Advanced Materials for Oral Application”, journal Materials [...]</jats:p>",
     "keywords": []
   },
   {
-    "title": "4 Piezoelectric smart materials",
-    "authors": "",
-    "doi": "10.1515/9783111379623-004",
+    "title": "Steel, Alloys, Green Chemistry, Bio-Based Materials and other Functional Materials",
+    "authors": "Ade Wahyu Yusariarta, Ramesh K. Agarwal",
+    "doi": "10.4028/b-g3q0ok",
     "year": 2025,
     "abstract": "",
     "keywords": []
@@ -72,9 +64,9 @@
     "keywords": []
   },
   {
-    "title": "3 Electrorheological (fluids) smart materials",
+    "title": "4 Piezoelectric smart materials",
     "authors": "",
-    "doi": "10.1515/9783111379623-003",
+    "doi": "10.1515/9783111379623-004",
     "year": 2025,
     "abstract": "",
     "keywords": []
@@ -83,6 +75,14 @@
     "title": "Nanomaterials, Functional and Special Materials, Materials Processing",
     "authors": "William C. Tang, Yurii Krutii, Sandip A. Kale, Ramesh K. Agarwal",
     "doi": "10.4028/b-5uln2a",
+    "year": 2025,
+    "abstract": "",
+    "keywords": []
+  },
+  {
+    "title": "3 Electrorheological (fluids) smart materials",
+    "authors": "",
+    "doi": "10.1515/9783111379623-003",
     "year": 2025,
     "abstract": "",
     "keywords": []
